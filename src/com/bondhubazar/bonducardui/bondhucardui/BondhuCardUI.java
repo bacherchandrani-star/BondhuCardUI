@@ -8,18 +8,10 @@ import android.view.View;
 import com.google.appinventor.components.annotations.*;
 import com.google.appinventor.components.common.ComponentCategory;
 import com.google.appinventor.components.runtime.*;
-
+import com.google.appinventor.components.annotations.Extension;
 import java.util.WeakHashMap;
 
-@DesignerComponent(
-    version = 1,
-    description = "Simple Common Card UI Extension",
-    category = ComponentCategory.EXTENSION,
-    nonVisible = true,
-    iconName = ""
-)
-@SimpleObject(external = true)
-
+@Extension
 public class BondhuCardUI extends AndroidNonvisibleComponent {
 
     private final Form form;
